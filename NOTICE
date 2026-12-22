@@ -1,0 +1,11 @@
+NOTICE – Drittanbieter-Modelle und Lizenzen
+
+Dieses Projekt enthält aktuell keine eingebundenen Drittanbieter-Modelle.
+Die Liste wird ergänzt, sobald Audio-Modelle eingebunden werden.
+
+Geplant / vorgesehen:
+- Ollama-Sprachmodell (Lyrics und Musik-Prompt): vom Nutzer frei gewählt über OLLAMA_MODEL.
+  Lizenz: je nach gewähltem Modell. Bitte die Lizenz des Modells selbst prüfen.
+- MusicGen (Audio-Worker): Lizenz: [ausstehend]
+- ACE-Step (Audio-Worker): Lizenz: [ausstehend]
+- ffmpeg (externes Werkzeug zur MP3-Konvertierung, nicht im Projekt enthalten): Lizenz: [ausstehend]

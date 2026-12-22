@@ -1,0 +1,20 @@
+# Abhängigkeiten
+node_modules/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Generierte Dateien (lokal)
+storage/
+
+# Umgebungsvariablen
+.env
+.env.local
+.env*.local
+
+# Logs und Systemdateien
+npm-debug.log*
+.DS_Store
+Thumbs.db
